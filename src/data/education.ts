@@ -16,7 +16,7 @@ export const education: EducationItem[] = [
   {
     degree: 'Bachelor of Technology in Computer Science & Engineering',
     institution: 'Vardhaman College of Engineering',
-    score: 'C.G.P.A: 8.1/10',
+    score: 'C.G.P.A: 8.21/10',
     start: 2022,
     end: 2026,
     accent: '#60a5fa',
